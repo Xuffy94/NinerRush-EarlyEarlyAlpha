@@ -1,0 +1,48 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niner Rush — Pertemuan 5 Polish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="game-header">
+        <h1>Niner Rush</h1>
+        <p class="subtitle">Catch the Green Circles of absolute convenience &amp; beat the clock to save the freaking world trade center!</p>
+    </header>
+
+    <main class="game-wrapper">
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+        <!-- Start / restart / mute game  -->
+        <div id="uiOverlay" class="ui-overlay" aria-live="polite">
+            <div id="overlayCard" class="overlay-card">
+                <h2 id="overlayTitle">NINER RUSH</h2>
+                <p id="overlayDesc" class="overlay-desc">
+                    Dude.
+                </p>
+                <div class="controls-hint">
+                    <span><strong>Move:</strong> WASD / Arrow Keys</span>
+                    <span><strong>Restart:</strong> Enter</span>
+                </div>
+                <p id="overlayStats" class="overlay-stats hidden"></p>
+                <button id="actionBtn" type="button" class="btn-primary">START GAME</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="hud-bar">
+        <div class="hud-controls-info">
+            <span>Controls: <strong>WASD</strong> / <strong>Arrow Keys</strong></span>
+            <span>Restart: <strong>Enter</strong></span>
+        </div>
+        <button id="muteBtn" type="button" class="btn-secondary" aria-pressed="false">
+            Sound: ON
+        </button>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
